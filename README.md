@@ -46,11 +46,12 @@ deliverables/
 ├── verify_labels.py        code sizes from MARS's symbol table                        *
 ├── make_figures.py         paper/figures/*.pdf|png
 ├── make_spreadsheet.py     results/results.xlsx
-├── make_evidence.sh        regenerates evidence/                                      *
 ├── tools/                  mips_core.py (our counting harness), mars_dump.py (see §3)
 ├── results/                results.xlsx (all data in one workbook) + the CSVs it is built from
-├── paper/                  main.tex, main.pdf (6 pages, IEEEtran conference), figures/ (all figures, PDF and PNG)
-
+├── paper/                  figures/ (all paper figures, PDF and PNG)
+├── QtSPIM screenshots/     the 9 programs run in QtSPIM 9.1.24, n = 8 (console output)
+├── MARS screenshots/       the 9 programs run in MARS 4.5, n = 8 (Instruction Counter)
+└── Presentation.pptx       the project presentation
 ```
 
 Scripts marked `*` use `tools/` and, for MARS or SPIM, your own installation (§3).
@@ -67,7 +68,6 @@ Scripts marked `*` use `tools/` and, for MARS or SPIM, your own installation (§
 | `run_mars.py` | MARS 4.5 jar, Java, `tools/mips_core.py` |
 | `run_spim.py` | `spim` (from QtSPIM or any SPIM install) |
 | `verify_labels.py` | `tools/mips_core.py`, `tools/mars_dump.py`, MARS 4.5 jar, Java |
-| `make_evidence.sh` | MARS 4.5 jar, `spim` |
 
 The `.asm` programs themselves need nothing but MARS 4.5 or QtSPIM.
 
@@ -112,7 +112,7 @@ python3 make_figures.py       # -> paper/figures/
 python3 make_spreadsheet.py   # -> results/results.xlsx
 ```
 
-The paper compiles from `paper/main.tex` with its `figures/` folder (Overleaf or any LaTeX).
+The paper itself is submitted separately; its figures are in `paper/figures/`.
 
 ---
 
@@ -127,7 +127,7 @@ The paper compiles from `paper/main.tex` with its `figures/` folder (Overleaf or
    instruction counts.
 5. **Code size is measured on the kernel region** (`kernel_begin` to `kernel_end`).
 6. **Setup, element work, loop control and leftover handling are counted separately**,
-   
+   using the kernel labels (`main_loop`, `cleanup`, `cl_loop`).
 ---
 
 
