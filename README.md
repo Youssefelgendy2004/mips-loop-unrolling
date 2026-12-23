@@ -1,5 +1,7 @@
 # Loop unrolling on a single-cycle MIPS core
 
+**Experiment video:** [Google Drive folder](https://drive.google.com/drive/folders/1qMLWTYEQ0z3TnBXxLJDvJiLXJq85tvsv)
+
 **Research question.** How do the loop-unrolling factor and array size shape the
 execution-time/code-size trade-off in single-cycle MIPS programs?
 
