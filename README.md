@@ -38,6 +38,7 @@ U = 2 (summation / copy / element-wise add). Whole-program speedup at n = 1000:
 ```
 deliverables/
 ├── README.md               this file
+├── REFERENCES.md           the paper's 12 references with DOI or official links
 ├── kernels/                9 programs: {sum,copy,eadd}_u{1,2,4}.asm
 ├── gen_kernels.py          writes kernels/ (single source of truth)
 ├── run_experiments.py      270-run grid -> results/raw_results.csv, model_check.csv   *
